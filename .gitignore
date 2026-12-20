@@ -1,0 +1,8 @@
+# 凭证与本地状态，永不入库
+*.key
+*.enc
+.env
+session.json
+state/
+__pycache__/
+.DS_Store
